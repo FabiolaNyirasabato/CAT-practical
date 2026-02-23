@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Job App UI</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+</head>
+<body class="bg-gray-100 p-6">
+
+<div class="grid md:grid-cols-6 gap-6">
+
+  <!-- Welcome Screen -->
+  <div class="bg-white rounded-2xl shadow p-6 text-center space-y-4">
+    <div class="h-32 bg-gray-200 rounded"></div>
+    <p class="text-gray-500">find job that match your skills</p>
+    <button class="bg-indigo-600 text-white px-6 py-2 rounded">sign in</button>
+  </div>
+   <!-- Login Screen -->
+  <div class="bg-white rounded-2xl shadow p-6 space-y-4">
+    <h2 class="text-lg font-semibold">welcome !!</h2>
+    <div>
+      <label class="block text-sm">Enter your email</label>
+      <input class="w-full border rounded px-3 py-2 mt-1" type="email">
+    </div>
+    <div>
+      <label class="block text-sm">Password</label>
+      <input class="w-full border rounded px-3 py-2 mt-1" type="password">
+    </div>
+    <button class="bg-indigo-600 text-white w-full py-2 rounded">create an account</button>
+  </div>
+
+  <!-- Create Profile -->
+  <div class="bg-white rounded-2xl shadow p-6 space-y-3">
+    <h2 class="font-bold text-center">CREATE A PROFILE</h2>
+    <input class="w-full border rounded px-3 py-2" placeholder="Names">
+    <input class="w-full border rounded px-3 py-2" placeholder="Age">
+   <input class="w-full border rounded px-3 py-2" placeholder="Gender">
+    <input class="w-full border rounded px-3 py-2" placeholder="Skill">
+    <input class="w-full border rounded px-3 py-2" placeholder="Hobbies">
+    <input class="w-full border rounded px-3 py-2" placeholder="Location">
+    <button class="bg-indigo-600 text-white w-full py-2 rounded">save profile</button>
+  </div>
+
+  <!-- Dashboard -->
+  <div class="bg-white rounded-2xl shadow p-6 space-y-4">
+    <h2 class="font-bold text-center">DASHBOARD</h2>
+    <input class="w-full border rounded px-3 py-2" placeholder="Search job/skills">
+    <ul class="space-y-2 text-gray-700">
+      <li>job detail</li>
+      <li>notification</li>
+      <li>new events</li>
+    </ul>
+    <button class="bg-indigo-600 text-white w-full py-2 rounded">next</button>
+  </div>
+ <!-- Job Details -->
+  <div class="bg-white rounded-2xl shadow p-6 space-y-3">
+    <h2 class="font-bold text-center">job details</h2>
+    <input class="w-full border rounded px-3 py-2" placeholder="job company">
+    <input class="w-full border rounded px-3 py-2" placeholder="job title">
+    <input class="w-full border rounded px-3 py-2" placeholder="job location">
+    <input class="w-full border rounded px-3 py-2" placeholder="required skill">
+    <button class="bg-indigo-600 text-white w-full py-2 rounded">apply now</button>
+  </div>
+
+  <!-- Success Screen -->
+  <div class="bg-white rounded-2xl shadow p-6 flex flex-col items-center justify-center space-y-6">
+    <div class="bg-indigo-600 text-white px-4 py-2 rounded">
+      application sent successfully
+    </div>
+    <button class="bg-indigo-600 text-white px-6 py-2 rounded">
+         back to home
+    </button>
+  </div>
+
+</div>
+
+</body>
+</html>
